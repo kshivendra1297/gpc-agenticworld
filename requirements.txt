@@ -1,0 +1,5 @@
+google-cloud-aiplatform[adk,agent_engines]
+gradio
+google-cloud-secret-manager
+cloud-sql-python-connector
+psycopg2-binary
